@@ -3,11 +3,23 @@
   "competition": "UEFA Champions League",
   "phase": "League phase",
   "matchday": 6,
-  "last_updated": "2026-12-09T16:38:56+00:00",
+  "last_updated": "2026-12-10T06:52:30+00:00",
   "source": "football-data.org",
   "standings": [
     {
       "rank": 1,
+      "team": "Real Madrid",
+      "played": 6,
+      "won": 6,
+      "draw": 0,
+      "lost": 0,
+      "gf": 22,
+      "ga": 10,
+      "gd": 12,
+      "points": 18
+    },
+    {
+      "rank": 2,
       "team": "Barcelona",
       "played": 6,
       "won": 5,
@@ -16,18 +28,6 @@
       "gf": 20,
       "ga": 8,
       "gd": 12,
-      "points": 15
-    },
-    {
-      "rank": 2,
-      "team": "Real Madrid",
-      "played": 5,
-      "won": 5,
-      "draw": 0,
-      "lost": 0,
-      "gf": 18,
-      "ga": 8,
-      "gd": 10,
       "points": 15
     },
     {
@@ -45,50 +45,50 @@
     {
       "rank": 4,
       "team": "Como",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "draw": 0,
+      "draw": 1,
       "lost": 1,
       "gf": 20,
       "ga": 6,
       "gd": 14,
-      "points": 12
+      "points": 13
     },
     {
       "rank": 5,
-      "team": "Liverpool",
-      "played": 5,
-      "won": 4,
-      "draw": 0,
-      "lost": 1,
-      "gf": 17,
-      "ga": 10,
-      "gd": 7,
-      "points": 12
-    },
-    {
-      "rank": 6,
       "team": "Real Betis",
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "draw": 0,
+      "draw": 1,
       "lost": 1,
       "gf": 10,
       "ga": 6,
       "gd": 4,
-      "points": 12
+      "points": 13
+    },
+    {
+      "rank": 6,
+      "team": "Borussia Dortmund",
+      "played": 6,
+      "won": 4,
+      "draw": 1,
+      "lost": 1,
+      "gf": 10,
+      "ga": 7,
+      "gd": 3,
+      "points": 13
     },
     {
       "rank": 7,
-      "team": "Arsenal",
-      "played": 5,
-      "won": 3,
-      "draw": 2,
-      "lost": 0,
-      "gf": 9,
-      "ga": 4,
-      "gd": 5,
-      "points": 11
+      "team": "Liverpool",
+      "played": 6,
+      "won": 4,
+      "draw": 0,
+      "lost": 2,
+      "gf": 18,
+      "ga": 12,
+      "gd": 6,
+      "points": 12
     },
     {
       "rank": 8,
@@ -104,6 +104,18 @@
     },
     {
       "rank": 9,
+      "team": "Arsenal",
+      "played": 6,
+      "won": 3,
+      "draw": 2,
+      "lost": 1,
+      "gf": 11,
+      "ga": 8,
+      "gd": 3,
+      "points": 11
+    },
+    {
+      "rank": 10,
       "team": "Aston Villa",
       "played": 6,
       "won": 3,
@@ -115,7 +127,7 @@
       "points": 10
     },
     {
-      "rank": 10,
+      "rank": 11,
       "team": "Manchester City",
       "played": 6,
       "won": 3,
@@ -124,18 +136,6 @@
       "gf": 15,
       "ga": 11,
       "gd": 4,
-      "points": 10
-    },
-    {
-      "rank": 11,
-      "team": "Borussia Dortmund",
-      "played": 5,
-      "won": 3,
-      "draw": 1,
-      "lost": 1,
-      "gf": 8,
-      "ga": 6,
-      "gd": 2,
       "points": 10
     },
     {
@@ -153,17 +153,29 @@
     {
       "rank": 13,
       "team": "Inter Milan",
-      "played": 5,
+      "played": 6,
       "won": 3,
       "draw": 0,
-      "lost": 2,
-      "gf": 10,
-      "ga": 6,
-      "gd": 4,
+      "lost": 3,
+      "gf": 11,
+      "ga": 8,
+      "gd": 3,
       "points": 9
     },
     {
       "rank": 14,
+      "team": "Porto",
+      "played": 6,
+      "won": 3,
+      "draw": 0,
+      "lost": 3,
+      "gf": 9,
+      "ga": 8,
+      "gd": 1,
+      "points": 9
+    },
+    {
+      "rank": 15,
       "team": "Club Brugge",
       "played": 6,
       "won": 3,
@@ -175,7 +187,7 @@
       "points": 9
     },
     {
-      "rank": 15,
+      "rank": 16,
       "team": "Villarreal",
       "played": 6,
       "won": 3,
@@ -187,7 +199,19 @@
       "points": 9
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "team": "Fenerbahçe",
+      "played": 6,
+      "won": 2,
+      "draw": 3,
+      "lost": 1,
+      "gf": 9,
+      "ga": 13,
+      "gd": -4,
+      "points": 9
+    },
+    {
+      "rank": 18,
       "team": "Bayern München",
       "played": 6,
       "won": 2,
@@ -199,7 +223,19 @@
       "points": 8
     },
     {
-      "rank": 17,
+      "rank": 19,
+      "team": "Atlético de Madrid",
+      "played": 6,
+      "won": 2,
+      "draw": 2,
+      "lost": 2,
+      "gf": 7,
+      "ga": 6,
+      "gd": 1,
+      "points": 8
+    },
+    {
+      "rank": 20,
       "team": "Manchester United",
       "played": 6,
       "won": 2,
@@ -211,43 +247,43 @@
       "points": 8
     },
     {
-      "rank": 18,
-      "team": "Fenerbahçe",
-      "played": 5,
-      "won": 2,
-      "draw": 2,
-      "lost": 1,
-      "gf": 7,
-      "ga": 11,
-      "gd": -4,
-      "points": 8
-    },
-    {
-      "rank": 19,
-      "team": "VfB Stuttgart",
-      "played": 5,
-      "won": 2,
-      "draw": 1,
-      "lost": 2,
-      "gf": 7,
-      "ga": 6,
-      "gd": 1,
-      "points": 7
-    },
-    {
-      "rank": 20,
-      "team": "Atlético de Madrid",
-      "played": 5,
-      "won": 2,
-      "draw": 1,
-      "lost": 2,
-      "gf": 6,
-      "ga": 5,
-      "gd": 1,
-      "points": 7
-    },
-    {
       "rank": 21,
+      "team": "Shakhtar Donetsk",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "gf": 7,
+      "ga": 5,
+      "gd": 2,
+      "points": 7
+    },
+    {
+      "rank": 22,
+      "team": "LASK",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "gf": 12,
+      "ga": 12,
+      "gd": 0,
+      "points": 7
+    },
+    {
+      "rank": 23,
+      "team": "VfB Stuttgart",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 7
+    },
+    {
+      "rank": 24,
       "team": "Viking",
       "played": 6,
       "won": 2,
@@ -259,7 +295,7 @@
       "points": 7
     },
     {
-      "rank": 22,
+      "rank": 25,
       "team": "Napoli",
       "played": 6,
       "won": 2,
@@ -271,7 +307,7 @@
       "points": 7
     },
     {
-      "rank": 23,
+      "rank": 26,
       "team": "RB Leipzig",
       "played": 6,
       "won": 2,
@@ -283,19 +319,31 @@
       "points": 7
     },
     {
-      "rank": 24,
-      "team": "Bodø/Glimt",
-      "played": 5,
+      "rank": 27,
+      "team": "Lille",
+      "played": 6,
       "won": 2,
       "draw": 1,
-      "lost": 2,
-      "gf": 5,
-      "ga": 9,
+      "lost": 3,
+      "gf": 7,
+      "ga": 11,
       "gd": -4,
       "points": 7
     },
     {
-      "rank": 25,
+      "rank": 28,
+      "team": "Bodø/Glimt",
+      "played": 6,
+      "won": 2,
+      "draw": 1,
+      "lost": 3,
+      "gf": 5,
+      "ga": 13,
+      "gd": -8,
+      "points": 7
+    },
+    {
+      "rank": 29,
       "team": "Roma",
       "played": 6,
       "won": 1,
@@ -307,43 +355,31 @@
       "points": 6
     },
     {
-      "rank": 26,
-      "team": "LASK",
-      "played": 5,
+      "rank": 30,
+      "team": "Lens",
+      "played": 6,
       "won": 2,
       "draw": 0,
-      "lost": 3,
-      "gf": 10,
-      "ga": 10,
-      "gd": 0,
+      "lost": 4,
+      "gf": 9,
+      "ga": 19,
+      "gd": -10,
       "points": 6
     },
     {
-      "rank": 27,
-      "team": "Porto",
-      "played": 5,
-      "won": 2,
-      "draw": 0,
-      "lost": 3,
-      "gf": 7,
-      "ga": 7,
-      "gd": 0,
-      "points": 6
-    },
-    {
-      "rank": 28,
-      "team": "Shakhtar Donetsk",
-      "played": 5,
+      "rank": 31,
+      "team": "PSV Eindhoven",
+      "played": 6,
       "won": 1,
-      "draw": 1,
+      "draw": 2,
       "lost": 3,
-      "gf": 4,
-      "ga": 5,
-      "gd": -1,
-      "points": 4
+      "gf": 5,
+      "ga": 10,
+      "gd": -5,
+      "points": 5
     },
     {
-      "rank": 29,
+      "rank": 32,
       "team": "Slavia Praha",
       "played": 6,
       "won": 1,
@@ -355,31 +391,7 @@
       "points": 4
     },
     {
-      "rank": 30,
-      "team": "Lille",
-      "played": 5,
-      "won": 1,
-      "draw": 1,
-      "lost": 3,
-      "gf": 6,
-      "ga": 11,
-      "gd": -5,
-      "points": 4
-    },
-    {
-      "rank": 31,
-      "team": "PSV Eindhoven",
-      "played": 5,
-      "won": 1,
-      "draw": 1,
-      "lost": 3,
-      "gf": 4,
-      "ga": 9,
-      "gd": -5,
-      "points": 4
-    },
-    {
-      "rank": 32,
+      "rank": 33,
       "team": "AEK Athens",
       "played": 6,
       "won": 1,
@@ -391,7 +403,7 @@
       "points": 4
     },
     {
-      "rank": 33,
+      "rank": 34,
       "team": "Feyenoord",
       "played": 6,
       "won": 1,
@@ -403,7 +415,7 @@
       "points": 3
     },
     {
-      "rank": 34,
+      "rank": 35,
       "team": "Sabah",
       "played": 6,
       "won": 1,
@@ -415,27 +427,15 @@
       "points": 3
     },
     {
-      "rank": 35,
-      "team": "Lens",
-      "played": 5,
-      "won": 1,
-      "draw": 0,
-      "lost": 4,
-      "gf": 5,
-      "ga": 19,
-      "gd": -14,
-      "points": 3
-    },
-    {
       "rank": 36,
       "team": "Slovan Bratislava",
-      "played": 5,
+      "played": 6,
       "won": 0,
       "draw": 0,
-      "lost": 5,
+      "lost": 6,
       "gf": 1,
-      "ga": 19,
-      "gd": -18,
+      "ga": 22,
+      "gd": -21,
       "points": 0
     }
   ]
